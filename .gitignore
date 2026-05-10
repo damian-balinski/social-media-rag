@@ -1,11 +1,7 @@
+# Python
 venv/
 .venv/
 env/
-.env
-db/posts.db
-db/*.db
-chroma_db/
-*.chroma
 __pycache__/
 *.py[cod]
 *$py.class
@@ -13,12 +9,25 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+
+# Env
+.env
+
+# Generated artefacts
+db/posts.db
+db/*.db
+db/chroma/
+db/data_quality.log
+
+# IDE
 .vscode/
 .idea/
 *.swp
+
+# OS
 .DS_Store
 Thumbs.db
-*.log
-logs/
+
+# Test
 .pytest_cache/
 .coverage
