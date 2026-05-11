@@ -1,0 +1,14 @@
+pydantic==2.9.2
+pydantic-settings==2.6.1
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+
+langchain==0.3.7
+langchain-core==0.3.21
+langchain-groq==0.2.1
+langgraph==0.2.50
+groq==0.13.0
+
+chromadb==0.5.20
+sentence-transformers==3.3.1
